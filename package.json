@@ -1,0 +1,14 @@
+{
+  "name": "openclaw-canvas-demo",
+  "version": "1.0.0",
+  "description": "OpenClaw Canvas 演示 - 可部署到 Vercel",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static site, no build needed'",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["openclaw", "canvas", "demo", "vercel"],
+  "author": "Aster",
+  "license": "MIT"
+}
